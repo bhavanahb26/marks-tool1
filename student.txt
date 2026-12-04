@@ -1,2 +1,6 @@
 name:bhavana
 class:3rd sem
+email:bhavanahb@gmail.com
+blood:b+
+clg:mrit
+place:lakshmipura
