@@ -4,3 +4,4 @@ email:bhavanahb@gmail.com
 blood:b+
 clg:mrit
 place:lakshmipura
+dis:mandya
